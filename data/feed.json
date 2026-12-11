@@ -1,0 +1,604 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-11T10:24:02.807Z",
+  "sources": [
+    {
+      "id": "time",
+      "publisher": "TIME",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "time-video",
+      "publisher": "TIME 공식 영상",
+      "ok": true,
+      "items": 5
+    },
+    {
+      "id": "mit-ai",
+      "publisher": "MIT News",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "deepmind",
+      "publisher": "Google DeepMind",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "scratchpad",
+      "publisher": "사티아 나델라 본인 블로그",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "amd",
+      "publisher": "AMD 뉴스룸",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "amd-ir",
+      "publisher": "AMD 투자자 공지",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "dodgers",
+      "publisher": "LA 다저스 · MLB",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "dodgers-video",
+      "publisher": "LA 다저스 공식 영상",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "variety-taylor",
+      "publisher": "Variety",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "id": "variety-nolan",
+      "publisher": "Variety",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "id": "variety-bong",
+      "publisher": "Variety",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "thr-taylor",
+      "publisher": "The Hollywood Reporter",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "id": "thr-nolan",
+      "publisher": "The Hollywood Reporter",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "id": "thr-bong",
+      "publisher": "The Hollywood Reporter",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "yonhap",
+      "publisher": "연합뉴스 영문판",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "billboard",
+      "publisher": "Billboard",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "lafc",
+      "publisher": "LAFC",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "lafc-video",
+      "publisher": "LAFC 공식 영상",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "lol-esports",
+      "publisher": "LoL Esports 공식 영상",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "id": "lck-video",
+      "publisher": "LCK 공식 영상",
+      "ok": true,
+      "items": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "9a56daf2a527bf6b63117606",
+      "personId": "taylor",
+      "title": "Taylor Swift Salutes Randy Newman at Society of Composers & Lyricists Event: ‘Every New Generation Born Creates Randy Newman Fans — Like Me’",
+      "url": "https://variety.com/2026/music/news/taylor-swift-speech-randy-newman-society-composers-lyricists-1236971546/",
+      "publisher": "Variety",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-10T19:03:27.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "13b5fd6d69b3a7602a4f8f5b",
+      "personId": "dario",
+      "title": "Anthropic CEO Dario Amodei on his staff's sudden extreme wealth",
+      "url": "https://www.youtube.com/shorts/fDFYNq7tZDQ",
+      "publisher": "TIME 공식 영상",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-10T18:00:40.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "bbbaa309f574c1a15fcf5f10",
+      "personId": "dario",
+      "title": "CEO Dario Amodei doesn’t know how many militaries Anthropic works with",
+      "url": "https://www.youtube.com/shorts/IpA2M97x4xA",
+      "publisher": "TIME 공식 영상",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-10T16:00:40.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "121ac3653ae8d0ba39e58383",
+      "personId": "dario",
+      "title": "How TIME chose Anthropic CEO Dario Amodei as 2026 Person of the Year",
+      "url": "https://www.youtube.com/shorts/RrVXS8H20eY",
+      "publisher": "TIME 공식 영상",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-10T15:11:21.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "588004ea63da8e0b2bef19ab",
+      "personId": "dario",
+      "title": "Anthropic's Dario Amodei has \"no doubt\" spies are targeting AI companies",
+      "url": "https://www.youtube.com/shorts/h0U6kVc5SKY",
+      "publisher": "TIME 공식 영상",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-10T13:30:39.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "fb3ffa61dfc993684cce4226",
+      "personId": "dario",
+      "title": "Dario Amodei Is TIME’s 2026 Person of the Year",
+      "url": "https://www.youtube.com/watch?v=owfR2IAV-dk",
+      "publisher": "TIME 공식 영상",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-10T13:00:08.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "19a1d0991cdd6712fabf4668",
+      "personId": "dario",
+      "title": "Why Dario Amodei Is TIME’s 2026 Person of the Year",
+      "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/",
+      "publisher": "TIME",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-10T12:38:09.000Z",
+      "discoveredAt": "2026-12-11T10:18:07.917Z"
+    },
+    {
+      "id": "2729257c84442dcddef35f25",
+      "personId": "dario",
+      "title": "Dario Amodei Is TIME’s 2026 Person of the Year",
+      "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+      "publisher": "TIME",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-10T12:38:02.000Z",
+      "discoveredAt": "2026-12-11T10:18:07.917Z"
+    },
+    {
+      "id": "c9f220fd114e7b6fc524ca6c",
+      "personId": "taylor",
+      "title": "Jesse Eisenberg Jokes He’s Ready for Taylor Swift Showdown at Golden Globes: “I Think She’s Worried”",
+      "url": "https://www.hollywoodreporter.com/music/music-news/jesse-eisenberg-jokes-taylor-swift-worried-showdown-golden-globes-1236773259/",
+      "publisher": "The Hollywood Reporter",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-09T23:35:34.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "bea87ba4724f984b9977da2e",
+      "personId": "taylor",
+      "title": "Oscar Predictions: Best Original Song — Taylor Swift, Jesse Eisenberg and Guitarricadelafuente Lead an Open Music Field",
+      "url": "https://variety.com/feature/2027-oscars-best-original-song-predictions-1236878522/",
+      "publisher": "Variety",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-09T23:35:00.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "a15323899f0a9c1ad10568e8",
+      "personId": "taylor",
+      "title": "Taylor Swift Makes Surprise Appearance at Academy Women’s Luncheon Presented by Chanel",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/taylor-swift-appearance-academy-womens-luncheon-chanel-1236772552/",
+      "publisher": "The Hollywood Reporter",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-09T03:29:23.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "0f9c5a581c5989888a78f07a",
+      "personId": "taylor",
+      "title": "Taylor Swift Makes Surprise Appearance at Academy and Chanel Women’s Luncheon in Los Angeles",
+      "url": "https://variety.com/2026/film/columns/taylor-swift-surprise-appearance-academy-chanel-womens-luncheon-1236969465/",
+      "publisher": "Variety",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-09T01:00:43.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "a4dd9b38d6e2d91596223c1c",
+      "personId": "faker",
+      "title": "Does Faker know his most played champions?",
+      "url": "https://www.youtube.com/shorts/D1N9wOJAQXA",
+      "publisher": "LoL Esports 공식 영상",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-08T16:47:03.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "0597b5e4b4af93b9e74bbb13",
+      "personId": "taylor",
+      "title": "Mike Colter and Cara Delevingne Celebrate Recognition for ‘Club Kid,’ Taylor Swift and ‘Digger’ at Golden Globes Nominations Announcement",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/mike-colter-cara-delevingne-golden-globes-nominations-1236770988/",
+      "publisher": "The Hollywood Reporter",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-07T20:05:41.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "500ce781b9efea50e293f688",
+      "personId": "taylor",
+      "title": "Taylor Swift Earns Golden Globes Nomination for “I Knew It, I Knew You”",
+      "url": "https://www.hollywoodreporter.com/music/film-tv-music-news/taylor-swift-golden-globes-nomination-toy-story-5-1236770616/",
+      "publisher": "The Hollywood Reporter",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-07T14:15:03.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "ef2b1fdb261f052a11d2f2e8",
+      "personId": "demis",
+      "title": "What does it mean to be a scientist in a world with AI?",
+      "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "publisher": "MIT News",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-07T14:00:00.000Z",
+      "discoveredAt": "2026-12-11T10:18:07.917Z"
+    },
+    {
+      "id": "f3ccb31ddbd6a3a6c721bf80",
+      "personId": "taylor",
+      "title": "Taylor Swift Lands Golden Globe Nomination for ‘I Knew It, I Knew You’ From ‘Toy Story 5’",
+      "url": "https://variety.com/2026/film/awards/taylor-swift-golden-globe-nomination-toy-story-5-i-knew-it-i-knew-you-1236966559/",
+      "publisher": "Variety",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-07T13:19:15.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "064f9e6ba1ee1aece500c465",
+      "personId": "taylor",
+      "title": "Taylor Swift Shares Her Takeaway From ‘Toy Story 5′ in Filmmakers’ Panel: ‘You Can Matter to Someone for Just a Time in Their Life, and That Can Be What It Needed to Be’",
+      "url": "https://variety.com/2026/music/news/taylor-swift-panel-fyc-toy-story-song-1236967294/",
+      "publisher": "Variety",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-07T01:02:57.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "97026e29f1d8ee4a61b2c032",
+      "personId": "satya",
+      "title": "The Two Frontiers of Intelligence",
+      "url": "https://snscratchpad.com/posts/two-frontiers-of-intelligence/",
+      "publisher": "사티아 나델라 본인 블로그",
+      "category": "본인 공개 글",
+      "publishedAt": "2026-12-06T00:00:00.000Z",
+      "discoveredAt": "2026-12-11T10:18:07.917Z"
+    },
+    {
+      "id": "3d25d6d6c9fd6c4e3b87ea32",
+      "personId": "taylor",
+      "title": "Taylor Swift, Lady Gaga, Phoebe Bridgers Boost Oscar’s Original Song Category",
+      "url": "https://variety.com/2026/artisans/news/taylor-swift-oscars-original-song-category-1236966263/",
+      "publisher": "Variety",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-05T19:20:00.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "67f08312bbfa08aad3571fbc",
+      "personId": "taylor",
+      "title": "Taylor Swift Reveals What She Looks for in Music Collaborators Like Sabrina Carpenter: “Pass the Vibe Check”",
+      "url": "https://www.hollywoodreporter.com/music/music-features/taylor-swift-julia-roberts-interview-thr-sabrina-carpenter-1236769994/",
+      "publisher": "The Hollywood Reporter",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-05T17:00:00.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "688542aae93cd1a5d096ccb0",
+      "personId": "taylor",
+      "title": "Taylor Swift’s ‘Ophelia’ Was Fated to Spend 10 Weeks at No. 1, With Help From a Video That Did Boffo in Cinemas and Inspired a Viral Dance Craze",
+      "url": "https://variety.com/2026/music/news/taylor-swift-fate-ophelia-hitmakers-1236965545/",
+      "publisher": "Variety",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-04T18:15:00.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "c5e9158bff660b7e97c1a6ff",
+      "personId": "taylor",
+      "title": "Taylor Swift Makes Surprise Appearance at Chiefs Game in L.A.",
+      "url": "https://www.hollywoodreporter.com/news/general-news/taylor-swift-surprise-cameo-chiefs-game-los-angeles-1236769296/",
+      "publisher": "The Hollywood Reporter",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-04T02:54:47.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "27867b76cde5f33e6588a080",
+      "personId": "lisa",
+      "title": "AMD and TSMC: Building the Future of Advanced Computing in America",
+      "url": "https://newsroom.amd.com/news/amd-tsmc-build-future-advanced-computing-america/",
+      "publisher": "AMD 뉴스룸",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "2ed2a233c99d9dad418bef39",
+      "personId": "taylor",
+      "title": "In Defense of Swifties: Taylor’s Fans Get a Bad Rap",
+      "url": "https://www.hollywoodreporter.com/music/music-features/swifties-power-taylor-swift-devoted-fans-1236766002/",
+      "publisher": "The Hollywood Reporter",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-03T14:30:00.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "0597718aa0cbf0f599f8d016",
+      "personId": "nolan",
+      "title": "Christopher Nolan Says Emily Blunt ‘Told Me Shut Up’ on ‘Oppenheimer’ Set Due to ‘Unhelpful’ Directing: ‘She Wasn’t Wrong’",
+      "url": "https://variety.com/2026/film/news/christopher-nolan-emily-blunt-shut-up-oppenheimer-set-1236963812/",
+      "publisher": "Variety",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-03T00:44:46.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "b3ac3863f7a65ae630751ddc",
+      "personId": "taylor",
+      "title": "Taylor Swift and Mindy Kaling Reveal Their Leadership Lessons at THR’s Women in Entertainment Event",
+      "url": "https://www.hollywoodreporter.com/news/general-news/taylor-swift-mindy-kaling-women-in-entertainment-event-1236766145/",
+      "publisher": "The Hollywood Reporter",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-02T22:20:53.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "02fddf29bccc3bb6d6a6c7fa",
+      "personId": "taylor",
+      "title": "Taylor Swift on Women in Hollywood Leadership: “A Woman Experiencing Extended Success Is Still Viewed as Quite Suspicious”",
+      "url": "https://www.hollywoodreporter.com/news/general-news/taylor-swift-sherry-lansing-award-speech-1236765150/",
+      "publisher": "The Hollywood Reporter",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-02T22:10:31.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "2c3c3d1616f3cdf0cfd12210",
+      "personId": "taylor",
+      "title": "Sherry Lansing Recalls the Moment She Recognized Taylor Swift’s “Enormous Heart” at THR’s Women in Entertainment Gala",
+      "url": "https://www.hollywoodreporter.com/news/general-news/sherry-lansing-taylor-swift-thr-women-in-entertainment-gala-1236767778/",
+      "publisher": "The Hollywood Reporter",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-02T20:45:11.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "a2de31fec55429a6508378f9",
+      "personId": "nolan",
+      "title": "Christopher Nolan Signs Letter to Congress Calling for Action on Federal Film Tax Incentive",
+      "url": "https://www.hollywoodreporter.com/business/business-news/christopher-nolan-congress-federal-tax-incentive-1236767658/",
+      "publisher": "The Hollywood Reporter",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-02T19:06:22.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "a80e248e95f7c70dc4f4af57",
+      "personId": "faker",
+      "title": "FAKER DIVES BACK IN",
+      "url": "https://www.youtube.com/shorts/nmX3XGknElc",
+      "publisher": "LoL Esports 공식 영상",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-02T15:00:23.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "eaab74bad2f66d9869a8b300",
+      "personId": "son",
+      "title": "안녕 LAFC 32화_'멀티골' 손흥민, LAFC를 구했다!",
+      "url": "https://www.youtube.com/watch?v=Ku2ViJRFHJk",
+      "publisher": "LAFC 공식 영상",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-02T03:00:37.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "e95efc8986f8467e5c20a857",
+      "personId": "nolan",
+      "title": "Matt Johnson Thinks Christopher Nolan Movies, Including ‘The Odyssey,’ Are “Cold and Dead”",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/matt-johnson-christopher-nolan-movies-cold-dead-1236766782/",
+      "publisher": "The Hollywood Reporter",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-02T02:07:11.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "fa51f9f554949d4e4487f576",
+      "personId": "nolan",
+      "title": "Christopher Nolan Pens Tribute to Michael Caine, His “Lucky Charm”: “Not Once in 20 Years Did He Ever Ask for a Second Take”",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/christopher-nolan-tribute-michael-caine-reaction-batman-1236766367/",
+      "publisher": "The Hollywood Reporter",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-01T21:30:55.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "53776649470cd22e31cd4150",
+      "personId": "nolan",
+      "title": "Christopher Nolan Pens Tribute to Michael Caine After Directing Him in 8 Movies: ‘Not Once in 20 Years Did He Ask for a Second Take’",
+      "url": "https://variety.com/2026/film/news/christopher-nolan-tribute-michael-caine-batman-1236962181/",
+      "publisher": "Variety",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-01T21:09:45.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "b32b539a90be70a3f5f8e32c",
+      "personId": "nolan",
+      "title": "Christopher Nolan Stands Up for ‘Digger’ After Tom Cruise Movie’s Historic Flop: ‘People Will Be Talking About This Film Forever’",
+      "url": "https://variety.com/2026/film/news/christopher-nolan-digger-tom-cruise-1236962098/",
+      "publisher": "Variety",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-01T19:51:43.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "6894fab646a839e6db413079",
+      "personId": "faker",
+      "title": "Claudio + Faker = The dream team",
+      "url": "https://www.youtube.com/shorts/HsnvbRmOWTU",
+      "publisher": "LoL Esports 공식 영상",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-01T17:00:29.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "8aeaa89732b6d3f883bfbd0e",
+      "personId": "nolan",
+      "title": "Matt Johnson Criticizes Christopher Nolan Movies for Being ‘Cold and Dead’: ‘They All Have No Soul’",
+      "url": "https://variety.com/2026/film/news/matt-johnson-criticizes-christopher-nolan-movies-cold-dead-1236961675/",
+      "publisher": "Variety",
+      "category": "공개 소식",
+      "publishedAt": "2026-12-01T05:41:09.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "c3d223bf48252e02265e7e67",
+      "personId": "son",
+      "title": "SON HEUNG-MIN GETS HIS SECOND GOAL OF THE NIGHT | LAFC vs STL",
+      "url": "https://www.youtube.com/watch?v=onjjWSjPzSs",
+      "publisher": "LAFC 공식 영상",
+      "category": "공개 소식",
+      "publishedAt": "2026-11-29T02:14:27.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "6b56d3a43cfb76564b683623",
+      "personId": "taylor",
+      "title": "Is Vanity Fair’s Hit Piece on Taylor Swift Really Journalism?",
+      "url": "https://variety.com/2026/music/columns/taylor-swift-vanity-fair-hit-piece-journalism-1236956512/",
+      "publisher": "Variety",
+      "category": "공개 소식",
+      "publishedAt": "2026-11-24T00:12:14.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "99d5c060cfebd8acd29de26b",
+      "personId": "taylor",
+      "title": "Taylor Swift, a Brenda Lee Superfan, Presents the Star With 10x Platinum Plaque for ‘Rockin’ Around the Christmas Tree’",
+      "url": "https://variety.com/2026/music/news/brenda-lee-taylor-swift-diamond-rockin-around-christmas-tree-1236956093/",
+      "publisher": "Variety",
+      "category": "공개 소식",
+      "publishedAt": "2026-11-23T18:22:51.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "30fdff8bc892f76dd5c26112",
+      "personId": "taylor",
+      "title": "CMA Awards See a 55% Ratings Bump in Key Adult Demo With Taylor Swift’s Return to the Show",
+      "url": "https://variety.com/2026/music/news/cma-awards-taylor-swift-big-ratings-increase-1236954677/",
+      "publisher": "Variety",
+      "category": "공개 소식",
+      "publishedAt": "2026-11-20T23:21:58.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "4ae01693c9086957aa010983",
+      "personId": "nolan",
+      "title": "‘GTA 6’ Sales Have Already Surpassed Christopher Nolan’s ‘The Odyssey’",
+      "url": "https://www.hollywoodreporter.com/business/digital/gta-6-sales-the-odyssey-1236759454/",
+      "publisher": "The Hollywood Reporter",
+      "category": "공개 소식",
+      "publishedAt": "2026-11-19T19:47:56.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "7a7a60b12dc12879f5f03bfb",
+      "personId": "nolan",
+      "title": "Steven Spielberg Calls ‘The Odyssey’ a ‘Showstopper’ and ‘One of the Greatest Things’ Matt Damon Has Ever Done",
+      "url": "https://variety.com/2026/film/news/the-odyssey-steven-spielberg-christopher-nolan-matt-damon-1236951881/",
+      "publisher": "Variety",
+      "category": "공개 소식",
+      "publishedAt": "2026-11-18T16:15:00.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "676d3b4f335fa6e546a64e4a",
+      "personId": "nolan",
+      "title": "Robert Downey Jr. Interviews Christopher Nolan, Matt Damon About ‘The Odyssey’ (Exclusive Video)",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/robert-downey-jr-interviews-christopher-nolan-matt-damon-odyssey-1236754426/",
+      "publisher": "The Hollywood Reporter",
+      "category": "공개 소식",
+      "publishedAt": "2026-11-13T19:38:50.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "aae30098bdb33830e25beb1a",
+      "personId": "nolan",
+      "title": "‘The Odyssey’ Returns to Imax 70mm Theaters Again After Record-Breaking Run",
+      "url": "https://variety.com/2026/film/news/the-odyssey-rerelease-imax-70mm-christopher-nolan-universal-1236940500/",
+      "publisher": "Variety",
+      "category": "공개 소식",
+      "publishedAt": "2026-11-05T18:30:01.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    },
+    {
+      "id": "d33734a7de6c2521d5f9401d",
+      "personId": "nolan",
+      "title": "Christopher Nolan’s ‘The Odyssey’ Will Return to Theaters Next Month as Awards Season Heats Up",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/the-odyssey-christopher-nolan-theatrical-rerelease-december-1236748623/",
+      "publisher": "The Hollywood Reporter",
+      "category": "공개 소식",
+      "publishedAt": "2026-11-05T18:30:00.000Z",
+      "discoveredAt": "2026-12-11T10:22:25.560Z"
+    }
+  ]
+}
